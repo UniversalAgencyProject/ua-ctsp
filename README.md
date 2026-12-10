@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Explore, compare, and critically test theoretical formulations of coexistence grounded in Universal Agency and Oneness. The aim is to improve explanatory power, coherence, and applicability, including the derivation of ethical and other consequences, without treating any particular formulation as immune to revision. Coordinate with UA-CTP so theories and viable transition pathways inform one another. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
+Explore, compare, and critically test theoretical formulations of coexistence grounded in Universal Agency and Shared Existence. The aim is to improve explanatory power, coherence, and applicability, including the derivation of ethical and other consequences, without treating any particular formulation as immune to revision. Coordinate with UA-CTP so theories and viable transition pathways inform one another. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
 
 ## Research workflow
 
