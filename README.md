@@ -1,2 +1,19 @@
-# ua-ctsp
-Comparative Theory-Space Program for Universal Agency.
+# Universal Agency Comparative Theory-Space Program (UA-CTSP)
+
+## Purpose
+
+Explore, compare, and critically test competing theoretical formulations of Universal Agency. The aim is to improve explanatory power, coherence, and applicability without treating any particular formulation as immune to revision.
+
+## Research workflow
+
+1. Identify a precise question and the relevant source version.
+2. Record candidate theories, their assumptions, and their distinguishing predictions or decisions.
+3. Test candidates against counterexamples, boundary cases, and alternative formulations.
+4. Record the evidence, unresolved objections, and reasons for any recommended revision.
+5. Keep research findings separate from endorsed foundational commitments.
+
+Proposed outputs include comparative studies, counterexample collections, theory maps, and reproducible research records. Existing pilot findings are not automatically published here; they require source and publication review.
+
+## Status and participation
+
+Initial public research scaffold — 10 December 2026. The scope and working practices below are provisional; this repository does not enact new canonical UA commitments. See [Foundations](https://github.com/UniversalAgencyProject/foundations), the [document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md), and the [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Licensing and governance remain under review.
