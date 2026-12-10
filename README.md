@@ -19,3 +19,7 @@ Proposed outputs include comparative studies, counterexample collections, theory
 ## Status and participation
 
 Initial public research scaffold — 10 December 2026. The scope and working practices below are provisional; this repository does not enact new canonical UA commitments. See [Foundations](https://github.com/UniversalAgencyProject/foundations), the [document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md), and the [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Licensing and governance remain under review.
+
+## Current public research questions
+
+See [UA-PUB-04 — Unresolved Problems and Research Questions](https://github.com/UniversalAgencyProject/foundations/blob/main/publications/v1.1/UA-PUB-04.md) in [UA Public Release v1.1](https://github.com/UniversalAgencyProject/foundations/tree/main/publications/v1.1) for 26 public questions, including the independence and joint sufficiency of the three conceptual foundations. The questions do not supersede existing study-specific authorizations or protocols.
