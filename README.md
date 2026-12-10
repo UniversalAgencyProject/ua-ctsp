@@ -2,7 +2,9 @@
 
 ## Purpose
 
-Explore, compare, and critically test theoretical formulations of coexistence grounded in Universal Agency and Shared Existence. The aim is to improve explanatory power, coherence, and applicability, including the derivation of ethical and other consequences, without treating any particular formulation as immune to revision. Coordinate with UA-CTP so theories and viable transition pathways inform one another. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
+Explore, compare, and critically test theoretical formulations of coexistence grounded in Universal Agency, Shared Existence, and Universal Empathy. The aim is to improve explanatory power, coherence, and applicability, including the derivation of ethical and other consequences, without treating any particular formulation as immune to revision. Coordinate with UA-CTP so theories and viable transition pathways inform one another. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
+
+A central question is whether Universal Empathy is independently necessary or can be derived from a deeper understanding of Shared Existence and Universal Agency, and whether the three foundations are jointly sufficient. Distinguish legal constraints, moral motivation, and their empirical realization.
 
 ## Research workflow
 
